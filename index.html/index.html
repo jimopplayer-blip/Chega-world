@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chega World</title>
+  <link rel="icon" type="image/png" href="Css/images/Chega%20world.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo" onclick="navigateTo('home')">
+      <img src="Css/images/Chega%20world.png" alt="Chega World Logo" class="logo-img" />
+      <span>CHEGA<span>WORLD</span></span>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu(true)">☰ Menu</button>
+  </header>
+
+  <div class="menu-overlay" id="menuOverlay">
+    <button class="close-menu" onclick="toggleMenu(false)">✕ Close</button>
+    <nav class="menu-links">
+      <div class="menu-link active" data-page="home" onclick="navigateTo('home')">Home</div>
+      <div class="menu-link" data-page="alien" onclick="navigateTo('alien')">Alien language</div>
+      <div class="menu-link" data-page="elo" onclick="navigateTo('elo')">Elo</div>
+      <div class="menu-link" data-page="battle" onclick="navigateTo('battle')">Elo battle</div>
+      <div class="menu-link" data-page="intro" onclick="navigateTo('intro')">Introduction</div>
+      <div class="menu-link" data-page="about" onclick="navigateTo('about')">About this website</div>
+    </nav>
+  </div>
+
+  <!-- PAGE 1: HOME -->
+  <main id="page-home" class="page active">
+    <div class="container">
+
+      <section class="hero-banner">
+        <div class="hero-content">
+          <span class="badge">Official Portal</span>
+          <h1>Welcome to the Chega World Hub</h1>
+          <p>
+            This is our chega website. No gays are allowed here. We have our alien language and idk here probably elo?.
+          </p>
+          <div class="blue-link-line">
+            Want to learn chega world's language?? Click <span id="blue-redirect-text" data-target="alien">Alien language</span> right now.
+          </div>
+        </div>
+      </section>
+
+      <section class="videos-block">
+        <h2>Chega Clips &amp; Vids</h2>
+
+        <div class="video-grid">
+          <div class="video-card">
+            <video src="videos/Aqua%20is%20femboy.mp4" controls preload="metadata"></video>
+            <h3>Aqua</h3>
+            <p>Aqua is a femboy.</p>
+          </div>
+
+          <div class="video-card">
+            <video src="videos/Movies%20&%20TV%202026-11-28%2020-04-32.mp4" controls preload="metadata"></video>
+            <h3>Ahanaf and tasmia</h3>
+            <p>The kidney touching story between ahanaf and tasmia.</p>
+          </div>
+
+          <div class="video-card">
+            <video src="videos/Aqua.mp4" controls preload="metadata"></video>
+            <h3>Aqua</h3>
+            <p>not lying.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- PAGE 2: ALIEN LANGUAGE -->
+  <main id="page-alien" class="page">
+    <div class="container codex-wrapper">
+      <div class="codex-header">
+        <span class="badge">Official Codex • V.2.0</span>
+        <h1>Alien language</h1>
+        <p class="codex-intro">
+          Alien language is a language that we use for bs. It’s the main language of the Chega world. Why do we use alien lang? Cuz, When we want to insult someone or say smt bs we use Alien language. This language is one of the easiest languages for humanity.
+        </p>
+      </div>
+
+      <div class="codex-card">
+        <h2>Chapter one: How to use it.</h2>
+        <p>We can Only use Alien language when we say</p>
+
+        <div class="hydra-box">
+          “Hydra<br />
+          (your comments)<br /><br />
+          Close hydra”
+        </div>
+
+        <p>
+          If we don’t use Hydra, then it won't count as an alien language. So, we have to use hydra at the start and close hydra at the bottom. And when we can’t speak in class, we will clap twice for open hydra and clap once for close hydra. Does the clap have to make noise? Not necessarily, if you are trying to say something to another guy who knows the alien language and when he’s looking/watching/staring at you or your hand; you can clap without making any noise, as long as the guy is seeing it.
+        </p>
+      </div>
+
+      <div class="codex-card">
+        <h2>Chapter two: Alien language words.</h2>
+        <p>
+          First of all, this is an updated version of Alien language. We can also call it, Alien language V.2.0.<br />
+          Last time, I noticed some of you guys were having a hard time talking in the alien language. So, we will change that.
+        </p>
+        <p>
+          This alien language will just be the antonym of real English words. So, if you wanna call someone ugly, just call them beautiful.
+        </p>
+        <p>
+          But there are some English words which have no antonyms or we don’t know yet, so let’s break down some grammar parts.
+        </p>
+
+        <ul class="grammar-list">
+          <li>1. he = she and she = he (Use the opposite gender)</li>
+          <li>2. Gay = 67</li>
+          <li>3. You = tansu</li>
+        </ul>
+
+        <div class="warning-note">
+          These are the main. Also, if you don’t use these as the alien language, you are adopted and a disgrace to our clan.
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE 3: ELO LEADERBOARD -->
+  <main id="page-elo" class="page">
+    <div class="container elo-wrapper">
+      <div class="elo-header">
+        <span class="badge">Leaderboard</span>
+        <h1>Elo</h1>
+      </div>
+
+      <div class="elo-card">
+        <ul id="elo-leaderboard" class="elo-list"></ul>
+      </div>
+
+      <!-- CUSTOMIZABLE TEXT OUTSIDE THE LEADERBOARD -->
+      <div class="elo-outside-note">
+        <p id="elo-custom-text">
+          What's an elo? I don't know either, I was making random shits.
+          But the higher is your elo, the better you are.
+          How to get elo? Just send me a video or any kind of proof of you winning in any games, and I will add it to the website.
+          The higher your elo is, the stronger you are. Currently, the games that you can get the most elo by playing are: Mvsd,fisch,chess.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE 4: ELO BATTLE -->
+  <main id="page-battle" class="page">
+    <div class="container battle-wrapper">
+      <div class="battle-header">
+        <span class="badge">1v1 Arena</span>
+        <h1>Elo battle</h1>
+      </div>
+
+      <!-- CUSTOMIZABLE TEXT ON ELO BATTLE -->
+      <div class="battle-custom-box">
+        <p id="battle-custom-text">
+          Here, you can 1v1 anyone. Win and get more elo. Lose and lose your elo. It's high risk, high reward. So, First choose the players and then press the random button. You need to be more than 300 elo in order to choose your own game. And when you are done, you have to press "copy info" and send it to me in discord. Based on that and who won, I will give elo. If you don't do this, then even if you win, no elo.
+        </p>
+      </div>
+
+      <div class="battle-card">
+        <div class="vs-grid">
+          <div class="vs-field">
+            <label for="fighter-one">Who 1 (Challenger)</label>
+            <input id="fighter-one" type="text" placeholder="Type Player 1..." list="elo-names-datalist" />
+          </div>
+
+          <div class="vs-badge">VS</div>
+
+          <div class="vs-field">
+            <label for="fighter-two">Who 2 (Opponent)</label>
+            <input id="fighter-two" type="text" placeholder="Type Player 2..." list="elo-names-datalist" />
+          </div>
+        </div>
+        <datalist id="elo-names-datalist"></datalist>
+
+        <!-- ^ MODE DROPDOWN -->
+        <div class="mode-picker-wrap">
+          <button type="button" id="mode-caret-btn" class="mode-caret-btn" aria-expanded="false">
+            <span>Mode: <strong id="current-mode-label">1. Random</strong></span>
+            <span id="caret-arrow" class="caret-arrow">^</span>
+          </button>
+
+          <div id="mode-dropdown" class="mode-dropdown">
+            <button type="button" class="mode-option active" data-mode="random">1. Random</button>
+            <button type="button" class="mode-option" data-mode="choose">2. Choose game (Need &gt; 300 Elo)</button>
+          </div>
+        </div>
+
+        <!-- RANDOM MODE PANEL -->
+        <div id="random-game-panel" class="game-panel">
+          <div class="picked-game-box">
+            <span class="picked-label">Selected Roblox Game</span>
+            <div id="picked-game-display" class="picked-game-title">Click Randomize to pick a game</div>
+          </div>
+          <button type="button" id="randomize-game-btn" class="primary-btn">Randomize Game</button>
+        </div>
+
+        <!-- CHOOSE GAME MODE PANEL (> 300 ELO REQUIRED) -->
+        <div id="choose-game-panel" class="game-panel hidden">
+          <div id="elo-gate-status" class="elo-gate-box locked"></div>
+
+          <div id="choose-game-controls" class="hidden">
+            <label for="game-search-input" class="sub-label">Search Roblox Games (<span id="game-pool-count">0</span> in pool)</label>
+            <input id="game-search-input" type="text" placeholder="Search a Roblox game..." />
+
+            <label for="game-select-dropdown" class="sub-label">Pick a Game</label>
+            <select id="game-select-dropdown"></select>
+
+            <button type="button" id="confirm-chosen-game-btn" class="primary-btn">Lock In Chosen Game</button>
+          </div>
+        </div>
+
+        <!-- SUMMARY FOR YOU TO COPY -->
+        <div class="summary-box">
+          <div class="summary-top">
+            <span>1v1 Match Summary</span>
+            <button type="button" id="copy-match-btn" class="secondary-btn">Copy Info to Send You</button>
+          </div>
+          <pre id="match-summary-text" class="match-summary-text"></pre>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE 5: INTRODUCTION -->
+  <main id="page-intro" class="page">
+    <div class="container intro-wrapper">
+      <div class="intro-header">
+        <span class="badge">Roster</span>
+        <h1>Introduction</h1>
+      </div>
+
+      <!-- 1 -->
+      <div class="intro-card">
+        <h2>Jimmy(Huzz puller)</h2>
+        <p class="intro-custom-text">I am Jimmy, I got more huzz than all of you guys bloodline. I like money. My first formula is: "Money = life". my quote is "The older, the more developed"</p>
+      </div>
+
+      <!-- 2 -->
+      <div class="intro-card">
+        <h2>Ai nafis</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 3 -->
+      <div class="intro-card">
+        <h2>Anika</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 4 -->
+      <div class="intro-card">
+        <h2>Aqua</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 5 -->
+      <div class="intro-card">
+        <h2>Brute Bob</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 6 -->
+      <div class="intro-card">
+        <h2 class="pink-name">MR: I don't wanna be online</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 7 -->
+      <div class="intro-card">
+        <h2>Mr.Zoro</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 8 -->
+      <div class="intro-card">
+        <h2>Shaim</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 9 -->
+      <div class="intro-card">
+        <h2>Tansu's Good Boy</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+
+      <!-- 10 -->
+      <div class="intro-card">
+        <h2>Tyrant</h2>
+        <p class="intro-custom-text">Send me in Discord And I will put it here!</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE 6: ABOUT THIS WEBSITE -->
+  <main id="page-about" class="page">
+    <div class="container">
+      <div class="about-box">
+        <span class="badge">Credits</span>
+        <h1>About this website</h1>
+        <p>
+          Full transparency: this website was generated with the help of AI, while I put together the HTML, CSS, and random shits to make it look clean and actually work across phones and PCs.
+          And drop me any videos, and I will add them to the website. Also, if you want to add your own videos, you can send me the video and I will add it to the website.
+        </p>
+        <p class="about-muted">
+          Built for Chega World.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="javascript/app.js"></script>
+</body>
+</html>
